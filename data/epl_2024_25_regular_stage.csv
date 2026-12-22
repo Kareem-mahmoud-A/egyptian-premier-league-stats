@@ -1,0 +1,154 @@
+date,round,home_team,away_team,home_goals,away_goals
+2024-10-30,1,Haras El Hodoud,Smouha,1,3
+2024-10-30,1,Tala'ea El Gaish,Al Masry,0,2
+2024-10-31,1,El Gouna,ZED,0,0
+2024-10-31,1,Modern Sport,ENPPI,0,0
+2024-11-01,1,Pharco,Al Ittihad,0,1
+2024-11-01,1,Pyramids,Petrojet,1,1
+2024-11-01,1,Zamalek,National Bank of Egypt,3,2
+2024-11-02,1,Ismaily,Ghazl El Mahalla,0,0
+2024-11-02,1,Al Ahly,Ceramica Cleopatra,5,2
+2024-11-07,2,Al Ittihad,Haras El Hodoud,1,0
+2024-11-07,2,Ghazl El Mahalla,Tala'ea El Gaish,2,3
+2024-11-07,2,ZED,Al Ahly,0,1
+2024-11-08,2,Petrojet,Modern Sport,1,1
+2024-11-08,2,Smouha,Zamalek,0,2
+2024-11-08,2,ENPPI,Pyramids,1,2
+2024-11-09,2,Al Masry,El Gouna,0,0
+2024-11-09,2,National Bank of Egypt,Pharco,0,0
+2024-11-09,2,Ceramica Cleopatra,Ismaily,1,0
+2024-11-22,3,Pharco,ENPPI,4,3
+2024-11-22,3,Pyramids,National Bank of Egypt,3,1
+2024-11-22,3,Al Ahly,Al Ittihad,1,1
+2024-11-23,3,El Gouna,Ghazl El Mahalla,0,1
+2024-11-23,3,Tala'ea El Gaish,Smouha,0,0
+2024-11-23,3,Zamalek,Al Masry,0,1
+2024-11-24,3,Ismaily,Petrojet,1,0
+2024-11-24,3,Haras El Hodoud,Ceramica Cleopatra,0,0
+2024-11-24,3,Modern Sport,ZED,0,0
+2024-11-30,4,Ceramica Cleopatra,Modern Sport,4,1
+2024-11-30,4,ZED,Haras El Hodoud,2,0
+2024-11-30,4,Al Ittihad,Tala'ea El Gaish,0,1
+2024-12-01,4,National Bank of Egypt,Al Ahly,0,0
+2024-12-01,4,ENPPI,Ismaily,1,0
+2024-12-01,4,Smouha,El Gouna,0,0
+2024-12-02,4,Al Masry,Pyramids,1,0
+2024-12-02,4,Petrojet,Pharco,1,2
+2024-12-02,4,Ghazl El Mahalla,Zamalek,0,4
+2024-12-19,5,Haras El Hodoud,Al Masry,0,0
+2024-12-19,5,Tala'ea El Gaish,Petrojet,0,1
+2024-12-19,5,Zamalek,Ceramica Cleopatra,1,1
+2024-12-20,5,El Gouna,ENPPI,1,0
+2024-12-20,5,Modern Sport,National Bank of Egypt,0,1
+2024-12-20,5,Pharco,ZED,1,2
+2024-12-21,5,Ghazl El Mahalla,Al Ittihad,0,0
+2024-12-21,5,Ismaily,Pyramids,1,1
+2025-01-07,5,Al Ahly,Smouha,2,0
+2024-12-24,6,ZED,ENPPI,0,0
+2024-12-24,6,Tala'ea El Gaish,Zamalek,2,2
+2024-12-25,6,Al Ittihad,Modern Sport,0,0
+2024-12-25,6,Ismaily,Haras El Hodoud,2,2
+2024-12-25,6,Pyramids,Pharco,3,0
+2024-12-26,6,National Bank of Egypt,Ceramica Cleopatra,1,2
+2024-12-26,6,Smouha,Ghazl El Mahalla,2,4
+2024-12-26,6,Al Masry,Al Ahly,0,2
+2024-12-26,6,Petrojet,El Gouna,1,0
+2024-12-29,7,Haras El Hodoud,Tala'ea El Gaish,3,0
+2024-12-29,7,Zamalek,Al Ittihad,2,0
+2024-12-30,7,El Gouna,Pyramids,0,1
+2024-12-30,7,ENPPI,Al Ahly,0,0
+2024-12-30,7,Pharco,Smouha,2,1
+2024-12-30,7,ZED,Petrojet,1,1
+2024-12-31,7,Ceramica Cleopatra,Al Masry,1,1
+2025-01-01,7,Modern Sport,Ismaily,0,3
+2025-01-01,7,Ghazl El Mahalla,National Bank of Egypt,0,1
+2025-01-10,8,Petrojet,ENPPI,0,0
+2025-01-10,8,Tala'ea El Gaish,Ceramica Cleopatra,0,1
+2025-01-11,8,National Bank of Egypt,Ismaily,1,0
+2025-01-11,8,Al Ittihad,ZED,0,1
+2025-01-12,8,Smouha,Modern Sport,1,0
+2025-01-15,8,Pyramids,Ghazl El Mahalla,3,0
+2025-01-15,8,Al Ahly,El Gouna,2,0
+2025-01-16,8,Zamalek,Haras El Hodoud,3,2
+2025-01-16,8,Al Masry,Pharco,1,0
+2025-01-21,9,El Gouna,National Bank of Egypt,1,2
+2025-01-21,9,Ghazl El Mahalla,Haras El Hodoud,0,1
+2025-01-21,9,ENPPI,Tala'ea El Gaish,0,1
+2025-01-21,9,Ismaily,Smouha,1,0
+2025-01-22,9,Pharco,Al Ahly,1,1
+2025-01-22,9,Ceramica Cleopatra,Al Ittihad,1,1
+2025-01-22,9,ZED,Pyramids,0,1
+2025-01-23,9,Petrojet,Al Masry,2,1
+2025-01-23,9,Modern Sport,Zamalek,1,0
+2025-01-26,10,Al Ittihad,Ismaily,1,0
+2025-01-26,10,Tala'ea El Gaish,Pharco,0,0
+2025-01-26,10,Al Ahly,Pyramids,2,2
+2025-01-26,10,Ghazl El Mahalla,Ceramica Cleopatra,0,1
+2025-01-27,10,Zamalek,El Gouna,4,1
+2025-01-27,10,Al Masry,ENPPI,2,1
+2025-01-27,10,Haras El Hodoud,Modern Sport,1,0
+2025-01-28,10,National Bank of Egypt,Petrojet,0,2
+2025-01-28,10,Smouha,ZED,2,1
+2025-01-31,11,El Gouna,Haras El Hodoud,0,1
+2025-01-31,11,Ismaily,Tala'ea El Gaish,1,2
+2025-01-31,11,Pyramids,Zamalek,3,0
+2025-02-01,11,ENPPI,National Bank of Egypt,0,1
+2025-02-01,11,ZED,Al Masry,1,1
+2025-02-01,11,Petrojet,Al Ittihad,0,0
+2025-02-01,11,Pharco,Ghazl El Mahalla,3,2
+2025-02-02,11,Ceramica Cleopatra,Smouha,0,1
+2025-02-02,11,Modern Sport,Al Ahly,1,3
+2025-02-06,12,Ceramica Cleopatra,Pharco,1,2
+2025-02-06,12,Ghazl El Mahalla,Modern Sport,2,1
+2025-02-06,12,Al Ahly,Petrojet,2,1
+2025-02-07,12,Haras El Hodoud,ENPPI,1,0
+2025-02-07,12,Smouha,Pyramids,0,1
+2025-02-07,12,Tala'ea El Gaish,El Gouna,0,0
+2025-02-07,12,Zamalek,Ismaily,2,0
+2025-02-08,12,Al Ittihad,Al Masry,1,2
+2025-02-08,12,National Bank of Egypt,ZED,1,1
+2025-02-11,13,Petrojet,Smouha,0,1
+2025-02-11,13,Pharco,Zamalek,0,1
+2025-02-11,13,Al Ahly,Ghazl El Mahalla,1,0
+2025-02-12,13,El Gouna,Ismaily,2,0
+2025-02-12,13,ZED,Ceramica Cleopatra,1,1
+2025-02-12,13,Al Masry,National Bank of Egypt,0,0
+2025-02-12,13,Pyramids,Haras El Hodoud,3,0
+2025-02-13,13,Modern Sport,Tala'ea El Gaish,0,0
+2025-02-13,13,ENPPI,Al Ittihad,1,1
+2025-02-16,14,Smouha,National Bank of Egypt,1,4
+2025-02-16,14,Zamalek,Petrojet,1,1
+2025-02-16,14,Haras El Hodoud,Pharco,2,0
+2025-02-16,14,Ismaily,Al Ahly,0,4
+2025-02-17,14,Ceramica Cleopatra,ENPPI,2,2
+2025-02-17,14,Al Ittihad,El Gouna,1,0
+2025-02-17,14,Modern Sport,Pyramids,0,1
+2025-02-18,14,Tala'ea El Gaish,ZED,1,0
+2025-02-18,14,Ghazl El Mahalla,Al Masry,1,0
+2025-02-21,15,ENPPI,Smouha,1,0
+2025-02-21,15,Pharco,Modern Sport,0,0
+2025-02-21,15,National Bank of Egypt,Al Ittihad,3,2
+2025-02-21,15,Petrojet,Haras El Hodoud,2,2
+2025-02-22,15,Al Masry,Ismaily,0,0
+2025-02-22,15,El Gouna,Ceramica Cleopatra,2,0
+2025-02-22,15,Al Ahly,Zamalek,1,1
+2025-02-23,15,ZED,Ghazl El Mahalla,2,0
+2025-02-23,15,Pyramids,Tala'ea El Gaish,2,1
+2025-02-26,16,Haras El Hodoud,Al Ahly,0,1
+2025-02-26,16,Modern Sport,El Gouna,2,3
+2025-02-26,16,Ismaily,Pharco,0,2
+2025-02-27,16,Smouha,Al Masry,0,3
+2025-02-27,16,Tala'ea El Gaish,National Bank of Egypt,2,2
+2025-02-27,16,Zamalek,ZED,1,1
+2025-02-28,16,Ghazl El Mahalla,ENPPI,3,0
+2025-02-28,16,Al Ittihad,Pyramids,1,3
+2025-02-28,16,Ceramica Cleopatra,Petrojet,4,1
+2025-03-03,17,Al Masry,Modern Sport,4,2
+2025-03-03,17,National Bank of Egypt,Haras El Hodoud,2,1
+2025-03-03,17,Pharco,El Gouna,0,0
+2025-03-04,17,Al Ittihad,Smouha,0,1
+2025-03-04,17,ENPPI,Zamalek,0,3
+2025-03-04,17,ZED,Ismaily,2,2
+2025-03-05,17,Al Ahly,Tala'ea El Gaish,2,0
+2025-03-05,17,Petrojet,Ghazl El Mahalla,2,1
+2025-03-05,17,Pyramids,Ceramica Cleopatra,2,1
