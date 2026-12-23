@@ -3,6 +3,10 @@
 A small data project on one season of the Egyptian Premier League. It takes every
 match result, rebuilds the league table from scratch, and then answers one question:
 
+![Points per game at home against away.](outputs/home_vs_away_points.png)
+
+*Points per game at home against away, from 153 matches.*
+
 **How much does playing at home actually help in the Egyptian Premier League?**
 
 ## The short answer
